@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+.env
+
+# Persistent data (SQLite + JSON configs) — default location
+data/
+
+# Legacy location (cuando los archivos vivian en cwd directamente)
+.dockerflow-*.json
+.dockerflow-*.db
+.dockerflow-*.db-wal
+.dockerflow-*.db-shm
+
+# Local notes / marketing — not part of the public repo
+linkdin.md
+recomendaciones.md
+docs/reddit.md
+# AI assistant context — internal, not for public repo
+CLAUDE.md
+
+# Planning notes — internal, not for public repo
+task/
